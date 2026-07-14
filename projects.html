@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Ernesto Arze</title>
+<meta name="description" content="Home lab projects: Active Directory environment build and VMware/SIEM monitoring practice, documented as case studies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="header-inner">
+    <a class="logo" href="index.html">EA<span>/</span>IT</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">MENU</button>
+    <nav class="primary">
+      <a href="index.html">Home</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" style="padding-bottom: 20px;">
+    <p class="eyebrow">Lab work, documented</p>
+    <h1 class="display" style="font-size: clamp(32px,5vw,46px);">Projects</h1>
+    <p class="lede">Since I don't have a job title with "IT" in it yet, I built the environment myself. Everything below is real infrastructure I stood up, broke, and fixed on my own hardware — written up the way I'd document a resolved ticket.</p>
+  </section>
+
+  <section class="block tight wrap">
+    <div class="ticket">
+      <div class="ticket-head">
+        <div>
+          <div class="ticket-id">TICKET #EA-001 · INFRASTRUCTURE BUILD</div>
+          <h3>Enterprise Directory Environment, Simulated Domain</h3>
+        </div>
+        <span class="pill pill-resolved">Resolved</span>
+      </div>
+      <div class="ticket-body">
+        <h4>Environment</h4>
+        <p>Home lab running Windows Server on VMware, standing in for a small-business or branch-office network: one domain controller, one file server, and managed endpoints.</p>
+        <h4>Objective</h4>
+        <p>Build and administer a working Active Directory domain the same way it would need to run in a real support environment — proper OU structure, least-privilege access, and policy enforcement, not just a default install.</p>
+        <h4>Actions taken</h4>
+        <ul>
+          <li>Deployed a Windows Server domain controller and configured Active Directory Domain Services from scratch.</li>
+          <li>Designed an OU structure and created/managed user and group accounts against it.</li>
+          <li>Authored and applied Group Policy Objects to enforce least-privilege access controls across the domain.</li>
+          <li>Added a file server and endpoint machines to the domain to validate policy inheritance and access behavior.</li>
+          <li>Documented the build so the environment is reproducible and each configuration decision has a written reason behind it.</li>
+        </ul>
+        <h4>Outcome</h4>
+        <p>A working, documented domain that mirrors the day-one environment an IT support hire is expected to already understand: OUs, GPOs, and account lifecycle management, without production risk attached to the learning.</p>
+        <div class="tag-row">
+          <span class="tech-tag">Windows Server</span>
+          <span class="tech-tag">Active Directory</span>
+          <span class="tech-tag">Group Policy</span>
+          <span class="tech-tag">VMware</span>
+          <span class="tech-tag">Least-privilege access</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ticket">
+      <div class="ticket-head">
+        <div>
+          <div class="ticket-id">TICKET #EA-002 · MONITORING &amp; RESPONSE</div>
+          <h3>Virtualized Endpoint Monitoring &amp; Incident Response Practice</h3>
+        </div>
+        <span class="pill pill-resolved">Resolved</span>
+      </div>
+      <div class="ticket-body">
+        <h4>Environment</h4>
+        <p>Multiple virtual machines under VMware, configured as endpoints to monitor, alongside a SIEM tool for log visibility.</p>
+        <h4>Objective</h4>
+        <p>Get comfortable with the other half of the support job — not just fixing what a user reports, but noticing a problem before it becomes a ticket, and following a structured process when something looks wrong.</p>
+        <h4>Actions taken</h4>
+        <ul>
+          <li>Deployed and monitored a set of virtual machines to simulate a small managed fleet.</li>
+          <li>Configured a SIEM tool to collect and surface endpoint activity.</li>
+          <li>Practiced incident response workflows end to end: identify, triage, investigate, resolve, document.</li>
+          <li>Ran structured troubleshooting scenarios to build repeatable diagnostic habits rather than guesswork.</li>
+        </ul>
+        <h4>Outcome</h4>
+        <p>A repeatable process for reading SIEM output and responding to it methodically — the same root-cause discipline used for years on building systems, now pointed at endpoints and logs instead of HVAC and life-safety panels.</p>
+        <div class="tag-row">
+          <span class="tech-tag">VMware</span>
+          <span class="tech-tag">SIEM</span>
+          <span class="tech-tag">Incident response</span>
+          <span class="tech-tag">Structured troubleshooting</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block tight wrap">
+    <div class="card" style="padding: 26px;">
+      <p style="margin:0; color: var(--ink-soft); font-size: 14.5px;">More lab work is in progress as part of ongoing certification study. Ask for a walkthrough — happy to screen-share the environment directly.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-inner">
+    <span>© 2026 Ernesto Arze</span>
+    <span><a href="mailto:ernestoarze1@gmail.com">ernestoarze1@gmail.com</a> · <a href="tel:+17037326869">(703) 732-6869</a> · Alexandria, VA</span>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+</body>
+</html>
